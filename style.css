@@ -46,3 +46,7 @@ button:hover {
 #tentativas {
   color: #555;
 }
+
+#btnReiniciar {
+  display: none;
+}
